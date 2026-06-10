@@ -1,0 +1,6 @@
+flask
+werkzeug
+ultralytics
+onnxruntime
+opencv-python
+imageio-ffmpeg
